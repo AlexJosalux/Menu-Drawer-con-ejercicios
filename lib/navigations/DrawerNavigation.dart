@@ -10,16 +10,10 @@ class MyDrawer extends StatelessWidget {
   Widget build(BuildContext context) {
     return Drawer(
       child: ListView(
+        padding: EdgeInsets.zero,
         children: [
           ListTile(
-            title: const Text('Informacion Personal'),
-            onTap: () {
-              Navigator.pop(context);
-              Navigator.pushReplacementNamed(context, '/');
-            },
-          ),
-          ListTile(
-            title: const Text('Pagina 1'),
+            title: const Text('Calculo de Salario'),
             onTap: () {
               Navigator.pop(context);
               Navigator.push(
@@ -29,7 +23,7 @@ class MyDrawer extends StatelessWidget {
             },
           ),
           ListTile(
-            title: const Text('Pagina 2'),
+            title: const Text('Calculo de Calorias'),
             onTap: () {
               Navigator.pop(context);
               Navigator.push(
@@ -39,7 +33,7 @@ class MyDrawer extends StatelessWidget {
             },
           ),
           ListTile(
-            title: const Text('Pagina 3'),
+            title: const Text('Lista VideoJuegos'),
             onTap: () {
               Navigator.pop(context);
               Navigator.push(

@@ -23,10 +23,15 @@ class Cuerpo extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Column(
+        title: Text('Menú Principal'),
+      ),
+      
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Text('Drawer'),
-            TextButton(
+            SizedBox(height: 20),
+            ElevatedButton(
               onPressed: () {
                 showDialog(
                   context: context,
@@ -53,9 +58,18 @@ class Cuerpo extends StatelessWidget {
       ),
       drawer: Drawer(
         child: ListView(
+          padding: EdgeInsets.zero,
           children: [
+            DrawerHeader(
+              padding: EdgeInsets.zero,
+              child: Image.asset(
+                'assets/images/logo.jpg',
+                fit: BoxFit.cover,
+                width: double.infinity,
+              ),
+            ),
             ListTile(
-              title: Text('Pagina 1'),
+              title: Text('Calculo de Salario'),
               onTap: () {
                 Navigator.pop(context);
                 Navigator.push(
@@ -65,7 +79,7 @@ class Cuerpo extends StatelessWidget {
               },
             ),
             ListTile(
-              title: Text('Pagina 2'),
+              title: Text('Calculo de Calorias'),
               onTap: () {
                 Navigator.pop(context);
                 Navigator.push(
@@ -75,7 +89,7 @@ class Cuerpo extends StatelessWidget {
               },
             ),
             ListTile(
-              title: Text('Pagina 3'),
+              title: Text('Lista VideoJuegos'),
               onTap: () {
                 Navigator.pop(context);
                 Navigator.push(
